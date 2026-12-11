@@ -41,27 +41,16 @@ A comunicação entre os componentes permite que o Zabbix consulte o banco de da
 
 
 | Tecnologia | Aplicação |
-
 |---|---|
-
 | Oracle Linux 9 | Sistema operacional |
-
 | Zabbix 7.0 | Monitoramento de infraestrutura |
-
 | Grafana 13.3 | Visualização de métricas |
-
 | MariaDB 10.5 | Banco de dados |
-
 | Nginx | Servidor web |
-
 | PHP 8.0 | Suporte à interface web do Zabbix |
-
 | SELinux | Controle de acesso obrigatório |
-
 | Firewall | Controle de comunicação entre serviços |
-
 | HTTPS | Comunicação criptografada |
-
 
 
 ## Implementações realizadas
