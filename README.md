@@ -1,8 +1,8 @@
-\# Linux Infrastructure Monitoring \& Security Lab
+﻿# Linux Infrastructure Monitoring & Security Lab
 
 
 
-\## Sobre o projeto
+## Sobre o projeto
 
 
 
@@ -18,7 +18,7 @@ O laboratório contempla a instalação, configuração, integração, monitoram
 
 
 
-\## Arquitetura da infraestrutura
+## Arquitetura da infraestrutura
 
 
 
@@ -26,9 +26,9 @@ O ambiente é composto por duas máquinas virtuais:
 
 
 
-\- \*\*Servidor de monitoramento:\*\* Oracle Linux 9, Zabbix Server 7.0, Grafana 13.3, Nginx e PHP.
+- **Servidor de monitoramento:** Oracle Linux 9, Zabbix Server 7.0, Grafana 13.3, Nginx e PHP.
 
-\- \*\*Servidor de banco de dados:\*\* Oracle Linux 9 e MariaDB 10.5.
+- **Servidor de banco de dados:** Oracle Linux 9 e MariaDB 10.5.
 
 
 
@@ -36,7 +36,7 @@ A comunicação entre os componentes permite que o Zabbix consulte o banco de da
 
 
 
-\## Tecnologias utilizadas
+## Tecnologias utilizadas
 
 
 
@@ -64,35 +64,35 @@ A comunicação entre os componentes permite que o Zabbix consulte o banco de da
 
 
 
-\## Implementações realizadas
+## Implementações realizadas
 
 
 
-\- Instalação e configuração do Zabbix Server.
+- Instalação e configuração do Zabbix Server.
 
-\- Instalação e configuração do MariaDB em servidor independente.
+- Instalação e configuração do MariaDB em servidor independente.
 
-\- Integração entre Zabbix e MariaDB.
+- Integração entre Zabbix e MariaDB.
 
-\- Instalação e configuração do Grafana.
+- Instalação e configuração do Grafana.
 
-\- Integração do Grafana com o Zabbix por meio de API.
+- Integração do Grafana com o Zabbix por meio de API.
 
-\- Configuração de acesso HTTPS ao Zabbix.
+- Configuração de acesso HTTPS ao Zabbix.
 
-\- Configuração de regras específicas de firewall.
+- Configuração de regras específicas de firewall.
 
-\- Análise e correção de bloqueios do SELinux.
+- Análise e correção de bloqueios do SELinux.
 
-\- Configuração do Zabbix Agent 2.
+- Configuração do Zabbix Agent 2.
 
-\- Criação de dashboards de monitoramento.
+- Criação de dashboards de monitoramento.
 
-\- Configuração e testes de alertas.
+- Configuração e testes de alertas.
 
 
 
-\## Monitoramento implementado
+## Monitoramento implementado
 
 
 
@@ -100,19 +100,19 @@ O ambiente contempla o monitoramento de:
 
 
 
-\- CPU.
+- CPU.
 
-\- Memória RAM.
+- Memória RAM.
 
-\- Armazenamento.
+- Armazenamento.
 
-\- Tráfego de rede.
+- Tráfego de rede.
 
-\- Estado de serviços Linux.
+- Estado de serviços Linux.
 
 
 
-\## Segurança da infraestrutura
+## Segurança da infraestrutura
 
 
 
@@ -120,19 +120,19 @@ Foram aplicadas configurações voltadas à proteção dos serviços e à comuni
 
 
 
-\- Regras específicas de firewall.
+- Regras específicas de firewall.
 
-\- Análise de eventos AVC do SELinux.
+- Análise de eventos AVC do SELinux.
 
-\- Criação de política SELinux específica para comunicação necessária entre serviços.
+- Criação de política SELinux específica para comunicação necessária entre serviços.
 
-\- Configuração de HTTPS.
+- Configuração de HTTPS.
 
-\- Controle de permissões de acesso.
+- Controle de permissões de acesso.
 
 
 
-\## Troubleshooting
+## Troubleshooting
 
 
 
@@ -140,19 +140,19 @@ Durante a implementação foram investigados e solucionados problemas relacionad
 
 
 
-\- Comunicação entre Zabbix e MariaDB.
+- Comunicação entre Zabbix e MariaDB.
 
-\- Permissões e bloqueios do SELinux.
+- Permissões e bloqueios do SELinux.
 
-\- Comunicação entre Grafana e API do Zabbix.
+- Comunicação entre Grafana e API do Zabbix.
 
-\- Configuração de certificados HTTPS.
+- Configuração de certificados HTTPS.
 
-\- Monitoramento de serviços Linux.
+- Monitoramento de serviços Linux.
 
 
 
-\## Objetivo profissional
+## Objetivo profissional
 
 
 
@@ -164,9 +164,10 @@ O projeto também serve como documentação técnica e portfólio de aprendizado
 
 
 
-\---
+---
 
 
 
-\*\*Autor:\*\* Vitor Leite Aguiar
+**Autor:** Vitor Leite Aguiar
+
 
