@@ -68,45 +68,32 @@ Principais tecnologias:
 
 
 
+
 ```mermaid
+flowchart TB
+    A[Administrador] -->|HTTPS| B[Nginx + Zabbix Web]
+    B -->|Requisições| C[Zabbix Server]
 
-flowchart TD
+    G[Grafana] -->|API HTTP/HTTPS| B
 
-    A[Administrador] -->|Acesso HTTPS| B[Nginx + Zabbix Web]
+    C -->|Endereço IP do servidor de banco de dados| D[MariaDB]
 
-    B --> C[Zabbix Server]
+    C -->|TCP 10050 - modo passivo| F[Zabbix Agent 2]
+    F -->|TCP 10051 - modo ativo| C
 
-    C -->|Conexão TCP 3306| D[MariaDB]
-
-    E[Grafana] -->|Consulta API| C
-
-    C -->|Monitoramento| F[Zabbix Agent 2]
-
-    F --- D
-
-
-
-    subgraph VM1[VM 1 - Servidor de Monitoramento]
-
+    subgraph VM1["VM 1 - Servidor de Monitoramento"]
         B
-
         C
-
-        E
-
+        G
     end
 
-
-
-    subgraph VM2[VM 2 - Servidor de Banco de Dados]
-
-        D
-
+    subgraph VM2["VM 2 - Servidor de Banco de Dados"]
         F
-
+        D
     end
-
 ```
+
+
 
 
 
