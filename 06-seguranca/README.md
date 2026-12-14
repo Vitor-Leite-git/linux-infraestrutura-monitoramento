@@ -41,17 +41,11 @@ As regras foram configuradas para permitir somente o acesso necessário aos serv
 
 
 | Porta TCP | Serviço | Finalidade |
-
 |---|---|---|
-
 | 3000 | Grafana | Acesso à interface web do Grafana |
-
 | 3306 | MariaDB | Comunicação do Zabbix Server com o banco de dados |
-
 | 8080 | Zabbix | Acesso HTTPS à interface web e à API |
-
 | 10050 | Zabbix Agent 2 | Verificações passivas pelo Zabbix Server |
-
 | 10051 | Zabbix Server | Recebimento de conexões de verificações ativas |
 
 
